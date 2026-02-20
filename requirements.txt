@@ -1,0 +1,6 @@
+requests	= Hacer las peticiones HTTP al sitio web (scraping)
+beautifulsoup4	= Parsear y navegar el HTML de la página web
+pandas	= Manejo de los datos tabulares (JSON → DataFrame, filtrado)
+streamlit	= Crear la interfaz web para mostrar y filtrar libros
+reportlab	= Generar el PDF con el reporte
+matplotlib	= Crear los gráficos (distribución de ratings) para el PDF
